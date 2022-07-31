@@ -17,11 +17,11 @@
 ### Spring AOP
 
 - [https://chagokx2.tistory.com/102](https://chagokx2.tistory.com/96)
-- [[https://velog.io/@flasharrow/Spring-Boot-AOP-개념-및-사용법](https://velog.io/@flasharrow/Spring-Boot-AOP-%EA%B0%9C%EB%85%90-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B2%95)](https://velog.io/@flasharrow/Spring-Boot-AOP-%EA%B0%9C%EB%85%90-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B2%95)
+- [https://velog.io/@flasharrow/Spring-Boot-AOP-개념-및-사용법](https://velog.io/@flasharrow/Spring-Boot-AOP-%EA%B0%9C%EB%85%90-%EB%B0%8F-%EC%82%AC%EC%9A%A9%EB%B2%95)
 
 ### Spring REST Docs
 
-- [[https://velog.io/@dae-hwa/Spring-REST-Docs-기본-설정과-API-문서-만들어보기](https://velog.io/@dae-hwa/Spring-REST-Docs-%EA%B8%B0%EB%B3%B8-%EC%84%A4%EC%A0%95%EA%B3%BC-API-%EB%AC%B8%EC%84%9C-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B3%B4%EA%B8%B0)](https://velog.io/@dae-hwa/Spring-REST-Docs-%EA%B8%B0%EB%B3%B8-%EC%84%A4%EC%A0%95%EA%B3%BC-API-%EB%AC%B8%EC%84%9C-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B3%B4%EA%B8%B0)
+- [https://velog.io/@dae-hwa/Spring-REST-Docs-기본-설정과-API-문서-만들어보기](https://velog.io/@dae-hwa/Spring-REST-Docs-%EA%B8%B0%EB%B3%B8-%EC%84%A4%EC%A0%95%EA%B3%BC-API-%EB%AC%B8%EC%84%9C-%EB%A7%8C%EB%93%A4%EC%96%B4%EB%B3%B4%EA%B8%B0)
 
 ### Jenkins vs Github Action
 
