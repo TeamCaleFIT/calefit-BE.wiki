@@ -30,11 +30,13 @@
 
 ### S3 혹은 이미지 관리
 
-- 
+- https://www.inflearn.com/chats/278798
 
 ### 배포 전략(레드그린, 카나리
 
-- 
+- [https://reference-m1.tistory.com/211](https://reference-m1.tistory.com/211)
+- [https://rainbound.tistory.com/223](https://rainbound.tistory.com/223)
+- [https://dev.classmethod.jp/articles/ci-cd-deployment-strategies-kr/](https://dev.classmethod.jp/articles/ci-cd-deployment-strategies-kr/)
 
 ### 네트워크 통신전략
 
