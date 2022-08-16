@@ -2,7 +2,7 @@
 <br>
 
 ### 브랜치 네이밍
-* `feature-{기능명}`과 같은 양식으로 작성한다.
+* `feature-{브랜치명}`과 같은 양식으로 작성한다.
 * 하이픈 뒷 부분은 카멜케이스로 작성한다. ex) `feature-templateWorkoutSet`
 
 <br>
